@@ -1,0 +1,39 @@
+snow_pro:
+  outputs:
+    dev:
+      account: XGSWGDR-IM21333
+      database: AIRBNB
+      password: hariharasudhaN@2026
+      role: ACCOUNTADMIN
+      schema: dbt_schema
+      threads: 1
+      type: snowflake
+      user: HARIHARASUDHAN25
+      warehouse: COMPUTE_WH
+  target: dev
+snowflake_aws:
+  outputs:
+    dev:
+      account: XGSWGDR-IM21333
+      database: AIRBNB
+      password: hariharasudhaN@2026
+      role: ACCOUNTADMIN
+      schema: dbt_schema
+      threads: 1
+      type: snowflake
+      user: HARIHARASUDHAN25
+      warehouse: COMPUTE_WH
+  target: dev
+snowflake_pro:
+  outputs:
+    dev:
+      account: XGSWGDR-IM21333
+      database: AIRBNB
+      password: hariharasudhaN2026
+      role: ACCOUNTADMIN
+      schema: 'dbt_scehma '
+      threads: 1
+      type: snowflake
+      user: HARIHARASUDHAN25
+      warehouse: airbnb
+  target: dev

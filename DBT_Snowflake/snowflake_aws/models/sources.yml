@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: STAGEING
+    database: AIRBNB
+    schema: STAGEING
+    tables:
+      - name: bookings
+      - name: hosts
+      - name: listings
